@@ -1,0 +1,9 @@
+# Project-specific exclusions
+plan.txt
+*.png
+
+# Virtual environment
+.venv/
+
+# Claude Code internal files
+.claude/
